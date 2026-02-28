@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import "./About.css";
 
-// IMPORT IMAGES
+// IMPORTIMAGES
 import heroBg from "../assets/hero-bg.jpg";
 import leader1 from "../assets/leader1.jpg";
 import leader2 from "../assets/leader2.jpg";
