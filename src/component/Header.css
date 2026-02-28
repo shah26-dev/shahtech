@@ -1,0 +1,147 @@
+/* =========================
+   ELITE SCROLL HEADER
+========================= */
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 99%;
+  z-index: 1000;
+  background: #000000f7;
+  transition: all 0.4s ease;
+}
+
+/* Dark after scroll */
+.header.scrolled {
+  background: rgba(10, 15, 25, 0.92);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Inner container */
+.header-inner {
+  max-width: 1300px;
+  margin: auto;
+  padding: 14px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: padding 0.3s ease;
+}
+
+/* Shrink effect */
+.header.scrolled .header-inner {
+  padding: 14px 30px;
+}
+
+/* LOGO */
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+}
+
+.logo span {
+  background: linear-gradient(90deg, #00d4ff, #007cc3);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav button {
+  background: none;
+  border: none;
+  color: #e0e0e0;
+  font-size: 15px;
+  cursor: pointer;
+  position: relative;
+  padding: 8px 0;
+  transition: 0.3s;
+}
+
+/* Hover underline */
+.nav button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #00d4ff, #007cc3);
+  transition: width 0.3s ease;
+}
+
+.nav button:hover {
+  color: white;
+}
+
+.nav button:hover::after {
+  width: 100%;
+}
+
+/* Active page indicator */
+.nav button.active {
+  color: #00d4ff;
+}
+
+.nav button.active::after {
+  width: 100%;
+}
+
+/* CTA */
+.nav .cta-btn {
+  padding: 10px 22px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #00d4ff, #007cc3);
+  color: white;
+  font-weight: 600;
+}
+
+.nav .cta-btn::after {
+  display: none;
+}
+
+.nav .cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,212,255,0.4);
+}
+
+/* MOBILE */
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+  .nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    padding: 30px;
+    flex-direction: column;
+    gap: 20px;
+    background: rgba(10,15,25,0.95);
+    backdrop-filter: blur(20px);
+    display: none;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}

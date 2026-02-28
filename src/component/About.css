@@ -1,0 +1,203 @@
+.about-page {
+  font-family: "Poppins", sans-serif;
+}
+
+/* HERO */
+.hero-section {
+  background: #0b0b0b;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+.hero-section h1 {
+  font-size: 48px;
+}
+.hero-section p {
+  color: #bbb;
+  max-width: 700px;
+  margin: auto;
+}
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+.stat {
+  background: #161616;
+  padding: 30px;
+  border-radius: 15px;
+  width: 180px;
+  transition: 0.3s;
+}
+.stat:hover {
+  transform: translateY(-8px);
+}
+.stat h2 {
+  color: #4f9cff;
+  font-size: 36px;
+}
+
+/* TIMELINE */
+.timeline-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+.timeline {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+}
+.year-box {
+  min-width: 200px;
+  padding: 20px;
+  background: #f5f5f5;
+  border-radius: 10px;
+}
+
+/* TESTIMONIAL */
+.testimonials-section {
+  background: black;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+.testimonial-card {
+  max-width: 700px;
+  margin: auto;
+  background: #1c1c1c;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+/* LEADERSHIP */
+.leadership-section {
+  padding: 100px 20px;
+  text-align: center;
+}
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+.leader-card {
+  padding: 17px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+.leader-card:hover {
+  transform: translateY(-10px);
+}
+.leader-img {
+  height: 180px;
+  background: #ccc;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* FAQ */
+.faq-section {
+  padding: 80px 20px;
+  background: #efefef;
+  text-align: center;
+}
+details {
+  margin: 15px auto;
+  max-width: 600px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+.hero-section {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 150px 20px;
+  color: white;
+  position: relative;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.7);
+  padding: 60px 20px;
+}
+
+.hero-section h1 {
+  font-size: 42px;
+}
+
+.hero-section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.leader-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+/* Brand logos grid like Appinventiv site */
+.logos-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 40px 0;
+  align-items: center;
+}
+
+.client-logo img {
+  width: 120px;
+  height: auto;
+  opacity: 0.7;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.client-logo img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* CLIENTS SECTION */
+.clients-section {
+  background: #161616;
+  padding: 15px 10%;
+  text-align: center;
+  color: #fff;
+}
+
+.clients-section h2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+/* Grid Layout */
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 50px;
+  align-items: center;
+}
+
+/* Logo Style */
+.client-logo img {
+  max-width: 140px;
+  width: 100%;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.client-logo img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.05);
+}

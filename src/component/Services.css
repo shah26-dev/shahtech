@@ -1,0 +1,195 @@
+/* FULL SCREEN SECTION */
+.lux-services {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #030719f7, #000000f7);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 80px 0;
+}
+
+/* PARALLAX BACKGROUND */
+.bg-layer {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  animation: float 12s ease-in-out infinite alternate;
+}
+
+.bg1 {
+  width: 500px;
+  height: 500px;
+  background: #007cc36b;
+  top: -150px;
+  left: -150px;
+}
+
+.bg2 {
+  width: 600px;
+  height: 600px;
+  background: #13386899;
+  bottom: -200px;
+  right: -150px;
+}
+
+@keyframes float {
+  from { transform: translateY(0px); }
+  to { transform: translateY(60px); }
+}
+
+/* CONTAINER */
+.lux-container {
+  width: 90%;
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+/* LEFT PANEL */
+.lux-left {
+  position: sticky;
+  top: 120px;
+  height: fit-content;
+  color: white;
+}
+
+.lux-left h2 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.lux-left p {
+  margin: 25px 0 35px;
+  color: #cfd9e6;
+  font-size: 18px;
+}
+
+/* BUTTON */
+.lux-btn {
+  background: #007cc3;
+  border: none;
+  padding: 16px 32px;
+  color: white;
+  font-size: 16px;
+  border-radius: 40px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s;
+  margin-top: 35px;
+}
+
+.lux-btn .arrow {
+  margin-left: 12px;
+  transition: transform 0.3s ease;
+}
+
+.lux-btn:hover .arrow {
+  transform: translateX(6px);
+}
+
+.lux-btn:hover {
+  background: #00aaff;
+}
+
+/* RIGHT SIDE */
+.lux-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* CARDS */
+.lux-card {
+  background: rgba(255,255,255,0.05);
+  padding: 35px 40px;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.08);
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+/* Magnetic Highlight */
+.lux-card::before {
+  content: "";
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(0,124,195,0.35), transparent 60%);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.lux-card:hover::before {
+  opacity: 1;
+}
+
+.lux-card h3 {
+  color: white;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.lux-card p {
+  color: #cfd9e6;
+  font-size: 15px;
+}
+
+.card-arrow {
+  position: absolute;
+  right: 30px;
+  top: 40px;
+  font-size: 20px;
+  color: #00d4ff;
+  transition: transform 0.3s ease;
+}
+
+.lux-card:hover .card-arrow {
+  transform: translateX(8px);
+}
+
+.lux-card:hover {
+  transform: translateY(-8px);
+  border-color: #007cc3;
+}
+
+.left-highlight-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.left-highlight-box h4 {
+  margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .lux-container {
+    grid-template-columns: 1fr;
+  }
+
+  .lux-left {
+    position: relative;
+    top: 0;
+    text-align: center;
+  }
+
+  .lux-left h2 {
+    font-size: 36px;
+  }
+}
