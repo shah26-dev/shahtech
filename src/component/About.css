@@ -17,12 +17,22 @@
   max-width: 700px;
   margin: auto;
 }
-.hero-stats {
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  margin-top: 50px;
-  flex-wrap: wrap;
+@media (max-width:768px){
+
+.hero-stats{
+flex-direction:column;
+align-items:center;
+}
+
+.stat{
+width:90%;
+max-width:300px;
+}
+
+.hero-section{
+padding:100px 20px;
+}
+
 }
 .stat {
   background: #161616;
@@ -165,11 +175,13 @@ summary {
 }
 
 /* CLIENTS SECTION */
-.clients-section {
+/*.clients-section {
   background: #161616;
-  padding: 15px 10%;
-  text-align: center;
-  color: #fff;
+  padding: 40px 20px;
+}
+  */
+  .clients-section{
+padding: 40px 20px;
 }
 
 .clients-section h2 {
@@ -200,4 +212,35 @@ summary {
   filter: grayscale(0%);
   opacity: 1;
   transform: scale(1.05);
+}
+
+body{
+overflow-x:hidden;
+}
+@media (max-width:768px){
+
+.hero-stats{
+flex-direction:column;
+align-items:center;
+gap:20px;
+}
+
+.stat{
+width:90%;
+max-width:280px;
+}
+
+.hero-overlay{
+padding:40px 15px;
+}
+
+.hero-section{
+padding:100px 15px;
+}
+
+}
+
+img{
+max-width:100%;
+height:auto;
 }
